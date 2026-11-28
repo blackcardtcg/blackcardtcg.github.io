@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-28T13:36:23.665Z",
+ "updatedAt": "2026-11-28T21:18:09.647Z",
  "machines": [
   {
    "id": "VCM350CKC20090001",
    "site": "เซ็นทรัล นครปฐม",
    "route": "อ.เมือง",
-   "updateTime": "11-28 21:35",
+   "updateTime": "11-29 05:17",
    "supplyTime": "11-24 19:59",
    "slots": [
     {
@@ -394,7 +394,7 @@
    "id": "VCM350CKC21050003",
    "site": "สยามดิสคัฟเวอรี่",
    "route": "ปทุมวัน",
-   "updateTime": "11-28 21:36",
+   "updateTime": "11-29 05:17",
    "supplyTime": "11-27 10:30",
    "slots": [
     {
@@ -803,7 +803,7 @@
    "id": "VCM600CKC24120705",
    "site": "เดอะมอลล์ไลฟ์สโตร์ บางแค",
    "route": "บางแค",
-   "updateTime": "11-28 21:35",
+   "updateTime": "11-29 05:17",
    "supplyTime": "11-27 14:39",
    "slots": [
     {
@@ -890,7 +890,7 @@
      "aisle": "018",
      "name": "[ 1 PACK ] [JP] ONE PIECE TCG - EXTRA BOOSTER - The World's Strongest Warriors OP17",
      "capacity": 18,
-     "qty": 16,
+     "qty": 15,
      "status": "Normal",
      "price": 200,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/2f355611d9624ad3b47931f5cd2336d4.jpg",
