@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-30T22:50:44.706Z",
+ "updatedAt": "2026-12-01T11:16:27.363Z",
  "machines": [
   {
    "id": "VCM350CKC20090001",
    "site": "เซ็นทรัล นครปฐม",
    "route": "อ.เมือง",
-   "updateTime": "12-01 06:50",
+   "updateTime": "12-01 19:15",
    "supplyTime": "11-24 19:59",
    "slots": [
     {
@@ -92,7 +92,7 @@
      "aisle": "018",
      "name": "[ 1 PACK ] [EN] Riftbound: League of Legends TCG Origins Booster Pack",
      "capacity": 18,
-     "qty": 6,
+     "qty": 5,
      "status": "Normal",
      "price": 400,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/c8bd3ea2390f48b89fe1a092ca9220bf.jpg",
@@ -102,7 +102,7 @@
      "aisle": "020",
      "name": "[ 1 PACK ] [ Japan Ver. ] ONE PIECE TCG - BOOSTER PACK -The World's Strongest Warriors- [OP-17]",
      "capacity": 18,
-     "qty": 14,
+     "qty": 13,
      "status": "Normal",
      "price": 230,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/68b0a80e21164d10bce4f0037a807196.png",
@@ -172,7 +172,7 @@
      "aisle": "027",
      "name": "[ 1 PACK ][ JP VER. ] ONE PIECE HEROINES EDITION VOL.2 BOOSTER PACK",
      "capacity": 18,
-     "qty": 6,
+     "qty": 4,
      "status": "Normal",
      "price": 140,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/6966d1db982d46c38fd81407603f9ed4.jpg",
@@ -222,7 +222,7 @@
      "aisle": "033",
      "name": "[ 1 BOX / 24 PACK ][JP VER.] ONE PIECE THE DOMINANCE OF GOD [OP-18]",
      "capacity": 4,
-     "qty": 3,
+     "qty": 2,
      "status": "Normal",
      "price": 2950,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/7b84934cf14c4e1dbec4406d69d5c858.png",
@@ -394,7 +394,7 @@
    "id": "VCM350CKC21050003",
    "site": "สยามดิสคัฟเวอรี่",
    "route": "ปทุมวัน",
-   "updateTime": "12-01 06:50",
+   "updateTime": "12-01 19:15",
    "supplyTime": "11-27 10:30",
    "slots": [
     {
@@ -433,7 +433,7 @@
      "capacity": 18,
      "qty": 18,
      "status": "Normal",
-     "price": 160,
+     "price": 100,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/dfd2e82664df423f89ce3b50e9f9f262.jpg",
      "cat": "ONE PIECE"
     },
@@ -443,7 +443,7 @@
      "capacity": 18,
      "qty": 18,
      "status": "Normal",
-     "price": 200,
+     "price": 170,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/2f355611d9624ad3b47931f5cd2336d4.jpg",
      "cat": "ONE PIECE"
     },
@@ -453,7 +453,7 @@
      "capacity": 18,
      "qty": 18,
      "status": "Normal",
-     "price": 180,
+     "price": 100,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/357682fd3ea8431ca23caefb37055191.jpg",
      "cat": "ONE PIECE"
     },
@@ -463,7 +463,7 @@
      "capacity": 18,
      "qty": 16,
      "status": "Normal",
-     "price": 190,
+     "price": 110,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/5b54f53af024417e81abe539979ca3bc.jpg",
      "cat": "ONE PIECE"
     },
@@ -493,7 +493,7 @@
      "capacity": 18,
      "qty": 18,
      "status": "Normal",
-     "price": 650,
+     "price": 449,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/03a72a6748d34d228849b1a9e3c10913.jpg",
      "cat": "ONE PIECE"
     },
@@ -511,7 +511,7 @@
      "aisle": "021",
      "name": "[ 1 PACK ][ JP VER. ] ONE PIECE ONE PIECE THE DOMINANCE OF GOD [OP-18] BOOSTER PACK",
      "capacity": 18,
-     "qty": 13,
+     "qty": 10,
      "status": "Normal",
      "price": 130,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/181b716ec4a94c5c8d3f801bfd3adf28.png",
@@ -713,7 +713,7 @@
      "capacity": 4,
      "qty": 4,
      "status": "Normal",
-     "price": 3990,
+     "price": 2390,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/ac06ee03c9fa4440ad3331c364fccfb0.jpg",
      "cat": "ONE PIECE"
     },
@@ -733,7 +733,7 @@
      "capacity": 4,
      "qty": 4,
      "status": "Normal",
-     "price": 5500,
+     "price": 3990,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/a3694360752146a68d4ce3e0787106ae.jpg",
      "cat": "ONE PIECE"
     },
@@ -743,7 +743,7 @@
      "capacity": 4,
      "qty": 4,
      "status": "Normal",
-     "price": 3790,
+     "price": 2590,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/cd720700f9404ce8b06f0f0cbe4fbb03.jpg",
      "cat": "ONE PIECE"
     },
@@ -803,7 +803,7 @@
    "id": "VCM600CKC24120705",
    "site": "เดอะมอลล์ไลฟ์สโตร์ บางแค",
    "route": "บางแค",
-   "updateTime": "12-01 06:50",
+   "updateTime": "12-01 19:15",
    "supplyTime": "11-27 14:39",
    "slots": [
     {
@@ -820,9 +820,9 @@
      "aisle": "011",
      "name": "[ 1 PACK ] [JP] ONE PIECE TCG - BOOSTER PACK - Adventure on KAMI’s Island- [OP-15]",
      "capacity": 18,
-     "qty": 18,
+     "qty": 15,
      "status": "Normal",
-     "price": 170,
+     "price": 100,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/357682fd3ea8431ca23caefb37055191.jpg",
      "cat": "ONE PIECE"
     },
@@ -832,7 +832,7 @@
      "capacity": 18,
      "qty": 18,
      "status": "Normal",
-     "price": 160,
+     "price": 100,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/dfd2e82664df423f89ce3b50e9f9f262.jpg",
      "cat": "ONE PIECE"
     },
@@ -882,7 +882,7 @@
      "capacity": 18,
      "qty": 18,
      "status": "Normal",
-     "price": 190,
+     "price": 110,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/5b54f53af024417e81abe539979ca3bc.jpg",
      "cat": "ONE PIECE"
     },
@@ -890,9 +890,9 @@
      "aisle": "018",
      "name": "[ 1 PACK ] [JP] ONE PIECE TCG - EXTRA BOOSTER - The World's Strongest Warriors OP17",
      "capacity": 18,
-     "qty": 15,
+     "qty": 14,
      "status": "Normal",
-     "price": 200,
+     "price": 170,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/2f355611d9624ad3b47931f5cd2336d4.jpg",
      "cat": "ONE PIECE"
     },
@@ -912,7 +912,7 @@
      "capacity": 18,
      "qty": 18,
      "status": "Normal",
-     "price": 650,
+     "price": 449,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/03a72a6748d34d228849b1a9e3c10913.jpg",
      "cat": "ONE PIECE"
     },
@@ -970,7 +970,7 @@
      "aisle": "024",
      "name": "[ 1 PACK ] [Thai] Battle of Talingchan : BT10 อันธการไร้นาม",
      "capacity": 18,
-     "qty": 14,
+     "qty": 12,
      "status": "Normal",
      "price": 50,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/e9a1a297839342699682d20424229ca5.jpg",
@@ -980,7 +980,7 @@
      "aisle": "025",
      "name": "[ 1 PACK ][ THAI VER. ] BATTLE OF TALINGCHAN BT11 JOURNEY TO นคร Z BOOSTER PACK",
      "capacity": 18,
-     "qty": 14,
+     "qty": 12,
      "status": "Normal",
      "price": 50,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/0e3c259573c44c308da5540a02d0a2cc.png",
@@ -1200,7 +1200,7 @@
      "aisle": "053",
      "name": "[ 1 BOX / 24 PACK ][JP VER.] ONE PIECE THE DOMINANCE OF GOD [OP-18]",
      "capacity": 4,
-     "qty": 3,
+     "qty": 2,
      "status": "Normal",
      "price": 2950,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/7b84934cf14c4e1dbec4406d69d5c858.png",
@@ -1212,7 +1212,7 @@
      "capacity": 4,
      "qty": 4,
      "status": "Normal",
-     "price": 5500,
+     "price": 3990,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/a3694360752146a68d4ce3e0787106ae.jpg",
      "cat": "ONE PIECE"
     },
@@ -1222,7 +1222,7 @@
      "capacity": 4,
      "qty": 4,
      "status": "Normal",
-     "price": 3790,
+     "price": 2590,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/cd720700f9404ce8b06f0f0cbe4fbb03.jpg",
      "cat": "ONE PIECE"
     },
@@ -1250,7 +1250,7 @@
      "aisle": "064",
      "name": "White Border Toploader Super 30 ชิ้น Blue Berry",
      "capacity": 6,
-     "qty": 4,
+     "qty": 3,
      "status": "Normal",
      "price": 150,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/eda44f0e83064cf68a3a5bea7e8264fa.png",
