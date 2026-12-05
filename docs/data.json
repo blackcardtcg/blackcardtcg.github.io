@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-05T13:35:22.722Z",
+ "updatedAt": "2026-12-05T21:28:27.375Z",
  "machines": [
   {
    "id": "VCM350CKC20090001",
    "site": "เซ็นทรัล นครปฐม",
    "route": "อ.เมือง",
-   "updateTime": "12-05 21:34",
+   "updateTime": "12-06 05:27",
    "supplyTime": "12-01 20:36",
    "slots": [
     {
@@ -152,7 +152,7 @@
      "aisle": "025",
      "name": "[ 1 PACK ][ JP VER. ] ONE PIECE ONE PIECE THE DOMINANCE OF GOD [OP-18] BOOSTER PACK",
      "capacity": 18,
-     "qty": 14,
+     "qty": 12,
      "status": "Normal",
      "price": 130,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/181b716ec4a94c5c8d3f801bfd3adf28.png",
@@ -394,7 +394,7 @@
    "id": "VCM350CKC21050003",
    "site": "สยามดิสคัฟเวอรี่",
    "route": "ปทุมวัน",
-   "updateTime": "12-05 21:35",
+   "updateTime": "12-06 05:27",
    "supplyTime": "12-02 21:07",
    "slots": [
     {
@@ -591,7 +591,7 @@
      "aisle": "029",
      "name": "[ 1 PACK ] [EN] POKEMON Mega Evolution - Ascended Heroes",
      "capacity": 18,
-     "qty": 13,
+     "qty": 11,
      "status": "Normal",
      "price": 590,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/066b153493b045f1bb89c79d5936d61f.jpg",
@@ -903,7 +903,7 @@
    "id": "VCM600CKC24120705",
    "site": "เดอะมอลล์ไลฟ์สโตร์ บางแค",
    "route": "บางแค",
-   "updateTime": "12-05 21:35",
+   "updateTime": "12-06 05:27",
    "supplyTime": "12-01 21:23",
    "slots": [
     {
