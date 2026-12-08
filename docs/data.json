@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-08T08:19:40.049Z",
+ "updatedAt": "2026-12-08T20:36:57.862Z",
  "machines": [
   {
    "id": "VCM350CKC20090001",
    "site": "เซ็นทรัล นครปฐม",
    "route": "อ.เมือง",
-   "updateTime": "12-08 16:18",
+   "updateTime": "12-09 04:36",
    "supplyTime": "12-01 20:36",
    "slots": [
     {
@@ -52,7 +52,7 @@
      "aisle": "014",
      "name": "[ 1 PACK ] [EN] Riftbound: League of Legends TCG Origins Booster Pack",
      "capacity": 18,
-     "qty": 2,
+     "qty": 1,
      "status": "Normal",
      "price": 400,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/c8bd3ea2390f48b89fe1a092ca9220bf.jpg",
@@ -152,8 +152,8 @@
      "aisle": "025",
      "name": "[ 1 PACK ][ JP VER. ] ONE PIECE ONE PIECE THE DOMINANCE OF GOD [OP-18] BOOSTER PACK",
      "capacity": 18,
-     "qty": 1,
-     "status": "Normal",
+     "qty": 0,
+     "status": "Sold Out",
      "price": 130,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/181b716ec4a94c5c8d3f801bfd3adf28.png",
      "cat": "ONE PIECE"
@@ -394,7 +394,7 @@
    "id": "VCM350CKC21050003",
    "site": "สยามดิสคัฟเวอรี่",
    "route": "ปทุมวัน",
-   "updateTime": "12-08 16:19",
+   "updateTime": "12-09 04:36",
    "supplyTime": "12-02 21:07",
    "slots": [
     {
@@ -591,7 +591,7 @@
      "aisle": "029",
      "name": "[ 1 PACK ] [EN] POKEMON Mega Evolution - Ascended Heroes",
      "capacity": 18,
-     "qty": 11,
+     "qty": 10,
      "status": "Normal",
      "price": 590,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/066b153493b045f1bb89c79d5936d61f.jpg",
@@ -903,7 +903,7 @@
    "id": "VCM600CKC24120705",
    "site": "เดอะมอลล์ไลฟ์สโตร์ บางแค",
    "route": "บางแค",
-   "updateTime": "12-08 16:19",
+   "updateTime": "12-09 04:36",
    "supplyTime": "12-01 21:23",
    "slots": [
     {
@@ -1170,7 +1170,7 @@
      "aisle": "032",
      "name": "[ 1 PACK ][ JP VER. ] DRAGONBALL FUSION WORLD BOOSTER PACK FB-11",
      "capacity": 18,
-     "qty": 17,
+     "qty": 16,
      "status": "Normal",
      "price": 100,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/31b6b941d7314926981f700bd275d2b6.png",
