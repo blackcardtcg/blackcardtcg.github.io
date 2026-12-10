@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-09T18:48:59.301Z",
+ "updatedAt": "2026-12-10T07:56:42.317Z",
  "machines": [
   {
    "id": "VCM350CKC20090001",
    "site": "เซ็นทรัล นครปฐม",
    "route": "อ.เมือง",
-   "updateTime": "12-10 02:48",
+   "updateTime": "12-10 15:55",
    "supplyTime": "12-01 20:36",
    "slots": [
     {
@@ -162,7 +162,7 @@
      "aisle": "026",
      "name": "[ 1 PACK ][ JP VER. ] ONE PIECE ONE PIECE THE DOMINANCE OF GOD [OP-18] BOOSTER PACK",
      "capacity": 18,
-     "qty": 17,
+     "qty": 16,
      "status": "Normal",
      "price": 130,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/181b716ec4a94c5c8d3f801bfd3adf28.png",
@@ -172,7 +172,7 @@
      "aisle": "027",
      "name": "[ 1 PACK ][ JP VER. ] ONE PIECE HEROINES EDITION VOL.2 BOOSTER PACK",
      "capacity": 18,
-     "qty": 14,
+     "qty": 13,
      "status": "Normal",
      "price": 140,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/6966d1db982d46c38fd81407603f9ed4.jpg",
@@ -222,7 +222,7 @@
      "aisle": "033",
      "name": "[ 1 BOX / 24 PACK ][JP VER.] ONE PIECE THE DOMINANCE OF GOD [OP-18]",
      "capacity": 4,
-     "qty": 4,
+     "qty": 3,
      "status": "Normal",
      "price": 2950,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/7b84934cf14c4e1dbec4406d69d5c858.png",
@@ -394,7 +394,7 @@
    "id": "VCM350CKC21050003",
    "site": "สยามดิสคัฟเวอรี่",
    "route": "ปทุมวัน",
-   "updateTime": "12-10 02:48",
+   "updateTime": "12-10 14:56",
    "supplyTime": "12-02 21:07",
    "slots": [
     {
@@ -903,7 +903,7 @@
    "id": "VCM600CKC24120705",
    "site": "เดอะมอลล์ไลฟ์สโตร์ บางแค",
    "route": "บางแค",
-   "updateTime": "12-10 02:48",
+   "updateTime": "12-10 15:56",
    "supplyTime": "12-01 21:23",
    "slots": [
     {
@@ -920,7 +920,7 @@
      "aisle": "011",
      "name": "[ 1 PACK ] [JP] ONE PIECE TCG - BOOSTER PACK - Adventure on KAMI’s Island- [OP-15]",
      "capacity": 18,
-     "qty": 16,
+     "qty": 15,
      "status": "Normal",
      "price": 100,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/357682fd3ea8431ca23caefb37055191.jpg",
@@ -1090,7 +1090,7 @@
      "aisle": "026",
      "name": "[ 1 PACK ][ ENG VER. ] LORCANA HYPERIA CITY BOOSTER PACK SET 14",
      "capacity": 18,
-     "qty": 17,
+     "qty": 15,
      "status": "Normal",
      "price": 250,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/9a0f04f25b184e529a6f3b119e885999.png",
@@ -1240,7 +1240,7 @@
      "aisle": "039",
      "name": "[ 1PACK ] [JP] POKEMON MEGA—Dream ex Loose pack",
      "capacity": 18,
-     "qty": 8,
+     "qty": 7,
      "status": "Normal",
      "price": 490,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/3eb342c5ad884e62bc018e5a547d62ae.jpg",
