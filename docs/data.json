@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-18T18:17:27.473Z",
+ "updatedAt": "2026-12-18T22:11:06.729Z",
  "machines": [
   {
    "id": "VCM350CKC20090001",
    "site": "เซ็นทรัล นครปฐม",
    "route": "อ.เมือง",
-   "updateTime": "12-19 02:16",
+   "updateTime": "12-19 06:10",
    "supplyTime": "12-11 21:36",
    "slots": [
     {
@@ -394,7 +394,7 @@
    "id": "VCM350CKC21050003",
    "site": "สยามดิสคัฟเวอรี่",
    "route": "ปทุมวัน",
-   "updateTime": "12-19 02:16",
+   "updateTime": "12-19 06:10",
    "supplyTime": "12-11 19:34",
    "slots": [
     {
@@ -711,7 +711,7 @@
      "aisle": "041",
      "name": "[ 1 PACK ] [ENG] YUGIOH! - BEYOND THE BRAVEF",
      "capacity": 18,
-     "qty": 17,
+     "qty": 16,
      "status": "Normal",
      "price": 60,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/2d8bf4f105834da888c1deefb6d2f909.png",
@@ -731,7 +731,7 @@
      "aisle": "043",
      "name": "[ 1 PACK ] [JP] YUGIOH! - LIMITED PACK GX RA YELLOW",
      "capacity": 18,
-     "qty": 18,
+     "qty": 14,
      "status": "Normal",
      "price": 120,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/7e108b3f068340d09b14dda43d8b2c70.jpg",
@@ -741,7 +741,7 @@
      "aisle": "044",
      "name": "[ 1 PACK ] [JP] YUGIOH! - UTILITY SELECTION",
      "capacity": 18,
-     "qty": 18,
+     "qty": 17,
      "status": "Normal",
      "price": 110,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/e6e8958219114b29a1ef9b7e922e4659.jpg",
@@ -903,7 +903,7 @@
    "id": "VCM600CKC24120705",
    "site": "เดอะมอลล์ไลฟ์สโตร์ บางแค",
    "route": "บางแค",
-   "updateTime": "12-19 02:16",
+   "updateTime": "12-19 06:10",
    "supplyTime": "12-18 20:18",
    "slots": [
     {
@@ -1360,7 +1360,7 @@
      "aisle": "049",
      "name": "[ 1 PACK ][ JAPAN VER. ] DIGIMON EX-13: EXTRA BOOSTER CHIVALROUS XIII",
      "capacity": 18,
-     "qty": 18,
+     "qty": 17,
      "status": "Normal",
      "price": 90,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/ea1e8ae551a84fddbc5b55e969e38a88.png",
