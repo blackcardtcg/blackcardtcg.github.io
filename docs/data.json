@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-18T13:27:39.102Z",
+ "updatedAt": "2026-12-18T18:17:27.473Z",
  "machines": [
   {
    "id": "VCM350CKC20090001",
    "site": "เซ็นทรัล นครปฐม",
    "route": "อ.เมือง",
-   "updateTime": "12-18 21:27",
+   "updateTime": "12-19 02:16",
    "supplyTime": "12-11 21:36",
    "slots": [
     {
@@ -62,7 +62,7 @@
      "aisle": "015",
      "name": "[ 1 PACK ] Battle of Talingchan - อันธการไร้นาม - BT10",
      "capacity": 18,
-     "qty": 14,
+     "qty": 12,
      "status": "Normal",
      "price": 50,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/5108a977c09049b7874731b023906431.png",
@@ -394,7 +394,7 @@
    "id": "VCM350CKC21050003",
    "site": "สยามดิสคัฟเวอรี่",
    "route": "ปทุมวัน",
-   "updateTime": "12-18 21:27",
+   "updateTime": "12-19 02:16",
    "supplyTime": "12-11 19:34",
    "slots": [
     {
@@ -903,7 +903,7 @@
    "id": "VCM600CKC24120705",
    "site": "เดอะมอลล์ไลฟ์สโตร์ บางแค",
    "route": "บางแค",
-   "updateTime": "12-18 21:27",
+   "updateTime": "12-19 02:16",
    "supplyTime": "12-18 20:18",
    "slots": [
     {
@@ -1440,7 +1440,7 @@
      "aisle": "055",
      "name": "[ 1 Box / 24 PACK ] [JP] ONE PIECE TCG - BOOSTER PACK -THE TIME OF BATTLE- [OP-16]",
      "capacity": 4,
-     "qty": 4,
+     "qty": 3,
      "status": "Normal",
      "price": 2590,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/cd720700f9404ce8b06f0f0cbe4fbb03.jpg",
