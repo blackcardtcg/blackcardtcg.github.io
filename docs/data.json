@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-21T00:31:47.138Z",
+ "updatedAt": "2026-12-21T06:10:43.977Z",
  "machines": [
   {
    "id": "VCM350CKC20090001",
    "site": "เซ็นทรัล นครปฐม",
    "route": "อ.เมือง",
-   "updateTime": "12-21 08:30",
+   "updateTime": "12-21 14:10",
    "supplyTime": "12-11 21:36",
    "slots": [
     {
@@ -62,7 +62,7 @@
      "aisle": "015",
      "name": "[ 1 PACK ] Battle of Talingchan - อันธการไร้นาม - BT10",
      "capacity": 18,
-     "qty": 11,
+     "qty": 10,
      "status": "Normal",
      "price": 50,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/5108a977c09049b7874731b023906431.png",
@@ -394,7 +394,7 @@
    "id": "VCM350CKC21050003",
    "site": "สยามดิสคัฟเวอรี่",
    "route": "ปทุมวัน",
-   "updateTime": "12-21 08:31",
+   "updateTime": "12-21 14:10",
    "supplyTime": "12-11 19:34",
    "slots": [
     {
@@ -903,7 +903,7 @@
    "id": "VCM600CKC24120705",
    "site": "เดอะมอลล์ไลฟ์สโตร์ บางแค",
    "route": "บางแค",
-   "updateTime": "12-21 08:31",
+   "updateTime": "12-21 14:10",
    "supplyTime": "12-18 20:18",
    "slots": [
     {
@@ -1270,7 +1270,7 @@
      "aisle": "040",
      "name": "[ 1 PACK ] [EN] YUGIOH! - CHAOS ORIGINS",
      "capacity": 18,
-     "qty": 18,
+     "qty": 17,
      "status": "Normal",
      "price": 60,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/920a55141079404db22c3cc2d8dee5b1.jpg",
@@ -1310,7 +1310,7 @@
      "aisle": "044",
      "name": "[ 1 PACK ][ JP VER. ][JA LOT] OCG YU-GI-OH! IMMORTALPHOENIX",
      "capacity": 18,
-     "qty": 17,
+     "qty": 15,
      "status": "Normal",
      "price": 60,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/2a05824d1e92416b8e4453d4347c7907.png",
@@ -1320,7 +1320,7 @@
      "aisle": "045",
      "name": "[ 1 PACK ] [JP] YUGIOH! - LIMITED PACK GX RA YELLOW",
      "capacity": 18,
-     "qty": 16,
+     "qty": 15,
      "status": "Normal",
      "price": 120,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/7e108b3f068340d09b14dda43d8b2c70.jpg",
@@ -1330,7 +1330,7 @@
      "aisle": "046",
      "name": "[ 1 PACK ][ ENG VER. ] YUGIOH! CREATION PACK 13 BOOSTER PACK",
      "capacity": 18,
-     "qty": 18,
+     "qty": 17,
      "status": "Normal",
      "price": 80,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/c1ce79c55691440cb0b3532ffcf3aaef.png",
