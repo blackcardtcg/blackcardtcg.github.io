@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-22T10:41:27.623Z",
+ "updatedAt": "2026-12-22T17:42:07.470Z",
  "machines": [
   {
    "id": "VCM350CKC20090001",
    "site": "เซ็นทรัล นครปฐม",
    "route": "อ.เมือง",
-   "updateTime": "12-22 18:41",
+   "updateTime": "12-23 01:41",
    "supplyTime": "12-11 21:36",
    "slots": [
     {
@@ -394,7 +394,7 @@
    "id": "VCM350CKC21050003",
    "site": "สยามดิสคัฟเวอรี่",
    "route": "ปทุมวัน",
-   "updateTime": "12-22 18:40",
+   "updateTime": "12-23 01:41",
    "supplyTime": "12-11 19:34",
    "slots": [
     {
@@ -541,7 +541,7 @@
      "aisle": "024",
      "name": "[ 1 PACK ][ JP VER. ] ONE PIECE ONE PIECE THE DOMINANCE OF GOD [OP-18] BOOSTER PACK",
      "capacity": 18,
-     "qty": 12,
+     "qty": 11,
      "status": "Normal",
      "price": 110,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/181b716ec4a94c5c8d3f801bfd3adf28.png",
@@ -903,7 +903,7 @@
    "id": "VCM600CKC24120705",
    "site": "เดอะมอลล์ไลฟ์สโตร์ บางแค",
    "route": "บางแค",
-   "updateTime": "12-22 18:40",
+   "updateTime": "12-23 01:41",
    "supplyTime": "12-18 20:18",
    "slots": [
     {
@@ -960,7 +960,7 @@
      "aisle": "015",
      "name": "[ 1 PACK ][ JP VER. ] ONE PIECE HEROINES EDITION VOL.2 BOOSTER PACK",
      "capacity": 18,
-     "qty": 16,
+     "qty": 15,
      "status": "Normal",
      "price": 140,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/549b36c61656487c91927e932d068633.png",
@@ -1120,7 +1120,7 @@
      "aisle": "029",
      "name": "[ 1 PACK ] [EN] Disney Lorcana : Winterspell Booster pack",
      "capacity": 18,
-     "qty": 18,
+     "qty": 17,
      "status": "Normal",
      "price": 320,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/d1c342c65d8347d7ae385c47616cef16.jpg",
@@ -1460,7 +1460,7 @@
      "aisle": "062",
      "name": "[ 1 BOX ] [ENG] YUGIOH! CHAOS ORIGINS",
      "capacity": 8,
-     "qty": 3,
+     "qty": 2,
      "status": "Normal",
      "price": 1600,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/89f8adb417f647349fd6e68d7e2d2749.jpg",
