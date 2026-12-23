@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-23T09:12:59.885Z",
+ "updatedAt": "2026-12-23T16:39:35.805Z",
  "machines": [
   {
    "id": "VCM350CKC20090001",
    "site": "เซ็นทรัล นครปฐม",
    "route": "อ.เมือง",
-   "updateTime": "12-23 17:12",
+   "updateTime": "12-24 00:39",
    "supplyTime": "12-11 21:36",
    "slots": [
     {
@@ -132,7 +132,7 @@
      "aisle": "023",
      "name": "[ 1 PACK ][ Janpan Ver.] ONE PIECE TCG - BOOSTER PACK - Adventure on KAMI’s Island- [OP-15]",
      "capacity": 18,
-     "qty": 5,
+     "qty": 4,
      "status": "Normal",
      "price": 100,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/65b7504e2a69427999364b32f1652990.png",
@@ -394,7 +394,7 @@
    "id": "VCM350CKC21050003",
    "site": "สยามดิสคัฟเวอรี่",
    "route": "ปทุมวัน",
-   "updateTime": "12-23 17:12",
+   "updateTime": "12-24 00:39",
    "supplyTime": "12-11 19:34",
    "slots": [
     {
@@ -691,7 +691,7 @@
      "aisle": "039",
      "name": "[ 1 PACK ][ ENG VER. ] LORCANA HYPERIA CITY BOOSTER PACK SET 14",
      "capacity": 18,
-     "qty": 15,
+     "qty": 14,
      "status": "Normal",
      "price": 250,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/9a0f04f25b184e529a6f3b119e885999.png",
@@ -903,7 +903,7 @@
    "id": "VCM600CKC24120705",
    "site": "เดอะมอลล์ไลฟ์สโตร์ บางแค",
    "route": "บางแค",
-   "updateTime": "12-23 17:12",
+   "updateTime": "12-24 00:04",
    "supplyTime": "12-18 20:18",
    "slots": [
     {
@@ -1370,7 +1370,7 @@
      "aisle": "04A",
      "name": "[ 1 PACK ] [Thai] Battle of Talingchan : BT10 อันธการไร้นาม",
      "capacity": 18,
-     "qty": 18,
+     "qty": 17,
      "status": "Normal",
      "price": 50,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/e9a1a297839342699682d20424229ca5.jpg",
@@ -1380,7 +1380,7 @@
      "aisle": "04B",
      "name": "[ 1 PACK ][ THAI VER. ] BATTLE OF TALINGCHAN BT11 JOURNEY TO นคร Z BOOSTER PACK",
      "capacity": 18,
-     "qty": 15,
+     "qty": 14,
      "status": "Normal",
      "price": 50,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/0e3c259573c44c308da5540a02d0a2cc.png",
