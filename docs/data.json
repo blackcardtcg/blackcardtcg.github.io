@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-25T00:53:49.304Z",
+ "updatedAt": "2026-12-25T07:16:22.684Z",
  "machines": [
   {
    "id": "VCM350CKC20090001",
    "site": "เซ็นทรัล นครปฐม",
    "route": "อ.เมือง",
-   "updateTime": "12-25 08:53",
+   "updateTime": "12-25 15:15",
    "supplyTime": "12-11 21:36",
    "slots": [
     {
@@ -52,7 +52,7 @@
      "aisle": "014",
      "name": "[ 1 PACK ][ JP VER. ] ONE PIECE HEROINES EDITION VOL.2 BOOSTER PACK",
      "capacity": 18,
-     "qty": 5,
+     "qty": 4,
      "status": "Normal",
      "price": 140,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/6966d1db982d46c38fd81407603f9ed4.jpg",
@@ -152,7 +152,7 @@
      "aisle": "025",
      "name": "[ 1 PACK ][ JP VER. ] ONE PIECE ONE PIECE THE DOMINANCE OF GOD [OP-18] BOOSTER PACK",
      "capacity": 18,
-     "qty": 17,
+     "qty": 16,
      "status": "Normal",
      "price": 110,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/181b716ec4a94c5c8d3f801bfd3adf28.png",
@@ -394,7 +394,7 @@
    "id": "VCM350CKC21050003",
    "site": "สยามดิสคัฟเวอรี่",
    "route": "ปทุมวัน",
-   "updateTime": "12-25 08:53",
+   "updateTime": "12-25 15:15",
    "supplyTime": "12-24 19:37",
    "slots": [
     {
@@ -571,7 +571,7 @@
      "aisle": "027",
      "name": "[ 1 PACK ] [TH] POKEMON 30TH CELEBRATION Booster Loose pack",
      "capacity": 18,
-     "qty": 7,
+     "qty": 6,
      "status": "Normal",
      "price": 99,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/dfbfc5be0f764ee2b842300936d9a622.png",
@@ -903,7 +903,7 @@
    "id": "VCM600CKC24120705",
    "site": "เดอะมอลล์ไลฟ์สโตร์ บางแค",
    "route": "บางแค",
-   "updateTime": "12-25 08:52",
+   "updateTime": "12-25 15:15",
    "supplyTime": "12-18 20:18",
    "slots": [
     {
