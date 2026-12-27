@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-27T01:01:14.320Z",
+ "updatedAt": "2026-12-27T07:01:16.548Z",
  "machines": [
   {
    "id": "VCM350CKC20090001",
    "site": "เซ็นทรัล นครปฐม",
    "route": "อ.เมือง",
-   "updateTime": "12-27 09:00",
+   "updateTime": "12-27 15:00",
    "supplyTime": "12-11 21:36",
    "slots": [
     {
@@ -52,8 +52,8 @@
      "aisle": "014",
      "name": "[ 1 PACK ][ JP VER. ] ONE PIECE HEROINES EDITION VOL.2 BOOSTER PACK",
      "capacity": 18,
-     "qty": 2,
-     "status": "Normal",
+     "qty": 0,
+     "status": "Sold Out",
      "price": 140,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/6966d1db982d46c38fd81407603f9ed4.jpg",
      "cat": "ONE PIECE"
@@ -152,7 +152,7 @@
      "aisle": "025",
      "name": "[ 1 PACK ][ JP VER. ] ONE PIECE ONE PIECE THE DOMINANCE OF GOD [OP-18] BOOSTER PACK",
      "capacity": 18,
-     "qty": 16,
+     "qty": 13,
      "status": "Normal",
      "price": 110,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/181b716ec4a94c5c8d3f801bfd3adf28.png",
@@ -372,7 +372,7 @@
      "aisle": "065",
      "name": "120ใบ BERYFAM ซองคลุมสลีฟ ชั้นนอก ซองใส่การ์ด ซองใส ใส่การ์ด การ์ดสะสม การ์ดไอดอล",
      "capacity": 6,
-     "qty": 6,
+     "qty": 5,
      "status": "Normal",
      "price": 150,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/d83e4b6b09bb4c968dc56f35f4193857.png",
@@ -394,7 +394,7 @@
    "id": "VCM350CKC21050003",
    "site": "สยามดิสคัฟเวอรี่",
    "route": "ปทุมวัน",
-   "updateTime": "12-27 08:01",
+   "updateTime": "12-27 14:01",
    "supplyTime": "12-24 19:37",
    "slots": [
     {
@@ -771,7 +771,7 @@
      "aisle": "047",
      "name": "[ 1 PACK ][JP VER.] DRAGGONBALL REACH THE GOD BOOSTER PACK FB12",
      "capacity": 18,
-     "qty": 18,
+     "qty": 17,
      "status": "Normal",
      "price": 100,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/dc207ef564d34178a2028fc9bde74bed.png",
@@ -791,7 +791,7 @@
      "aisle": "049",
      "name": "[ 1 PACK ] [JP] BOOSTER PACK -CROSS FORCE- [FB10]",
      "capacity": 18,
-     "qty": 18,
+     "qty": 17,
      "status": "Normal",
      "price": 100,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/e044a16292464140a2d282ccca168ddd.jpg",
@@ -903,7 +903,7 @@
    "id": "VCM600CKC24120705",
    "site": "เดอะมอลล์ไลฟ์สโตร์ บางแค",
    "route": "บางแค",
-   "updateTime": "12-27 09:00",
+   "updateTime": "12-27 15:00",
    "supplyTime": "12-25 19:45",
    "slots": [
     {
@@ -1240,7 +1240,7 @@
      "aisle": "039",
      "name": "[ 1 PACK ][ THAI VER. ] POKEMON พายุคลื่นคู่พลัง MA7 BOOSTER PACK",
      "capacity": 18,
-     "qty": 14,
+     "qty": 13,
      "status": "Normal",
      "price": 49,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/383ad9ff24a547f08b4081e74c944277.png",
