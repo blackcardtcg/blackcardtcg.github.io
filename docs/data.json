@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-29T03:16:53.027Z",
+ "updatedAt": "2026-12-29T11:18:37.827Z",
  "machines": [
   {
    "id": "VCM350CKC20090001",
    "site": "เซ็นทรัล นครปฐม",
    "route": "อ.เมือง",
-   "updateTime": "12-29 11:16",
+   "updateTime": "12-29 19:18",
    "supplyTime": "12-11 21:36",
    "slots": [
     {
@@ -102,7 +102,7 @@
      "aisle": "020",
      "name": "[ 1 PACK ] [ Japan Ver. ] ONE PIECE TCG - BOOSTER PACK -The World's Strongest Warriors- [OP-17]",
      "capacity": 18,
-     "qty": 13,
+     "qty": 12,
      "status": "Normal",
      "price": 170,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/68b0a80e21164d10bce4f0037a807196.png",
@@ -152,7 +152,7 @@
      "aisle": "025",
      "name": "[ 1 PACK ][ JP VER. ] ONE PIECE ONE PIECE THE DOMINANCE OF GOD [OP-18] BOOSTER PACK",
      "capacity": 18,
-     "qty": 8,
+     "qty": 2,
      "status": "Normal",
      "price": 110,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/181b716ec4a94c5c8d3f801bfd3adf28.png",
@@ -302,7 +302,7 @@
      "aisle": "051",
      "name": "[ 2 PACKS ][ English Ver.] ONE PIECE TCG - THE TIME OF BATTLE- [OP-16] Double Pack Set [DP-11]",
      "capacity": 6,
-     "qty": 3,
+     "qty": 2,
      "status": "Normal",
      "price": 990,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/dc6f37e8ff0f43eaab8c9e28724f33be.png",
@@ -332,7 +332,7 @@
      "aisle": "054",
      "name": "[ 2 PACKS ][ English Ver.] ONE PIECE TCG - THE TIME OF BATTLE- [OP-16] Double Pack Set [DP-11]",
      "capacity": 6,
-     "qty": 4,
+     "qty": 3,
      "status": "Normal",
      "price": 990,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/dc6f37e8ff0f43eaab8c9e28724f33be.png",
@@ -372,7 +372,7 @@
      "aisle": "065",
      "name": "120ใบ BERYFAM ซองคลุมสลีฟ ชั้นนอก ซองใส่การ์ด ซองใส ใส่การ์ด การ์ดสะสม การ์ดไอดอล",
      "capacity": 6,
-     "qty": 5,
+     "qty": 4,
      "status": "Normal",
      "price": 150,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/d83e4b6b09bb4c968dc56f35f4193857.png",
@@ -394,7 +394,7 @@
    "id": "VCM350CKC21050003",
    "site": "สยามดิสคัฟเวอรี่",
    "route": "ปทุมวัน",
-   "updateTime": "12-29 11:16",
+   "updateTime": "12-29 19:18",
    "supplyTime": "12-24 19:37",
    "slots": [
     {
@@ -561,7 +561,7 @@
      "aisle": "026",
      "name": "[ 1 PACK ][ THAI VER. ] POKEMON พายุคลื่นคู่พลัง MA7 BOOSTER PACK",
      "capacity": 18,
-     "qty": 9,
+     "qty": 7,
      "status": "Normal",
      "price": 49,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/383ad9ff24a547f08b4081e74c944277.png",
@@ -903,7 +903,7 @@
    "id": "VCM600CKC24120705",
    "site": "เดอะมอลล์ไลฟ์สโตร์ บางแค",
    "route": "บางแค",
-   "updateTime": "12-29 11:16",
+   "updateTime": "12-29 19:17",
    "supplyTime": "12-25 19:45",
    "slots": [
     {
@@ -1230,7 +1230,7 @@
      "aisle": "038",
      "name": "[ 1 PACK ][ THAI VER. ] POKEMON พายุคลื่นคู่พลัง MA7 BOOSTER PACK",
      "capacity": 18,
-     "qty": 3,
+     "qty": 2,
      "status": "Normal",
      "price": 49,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/383ad9ff24a547f08b4081e74c944277.png",
@@ -1240,7 +1240,7 @@
      "aisle": "039",
      "name": "[ 1 PACK ][ THAI VER. ] POKEMON พายุคลื่นคู่พลัง MA7 BOOSTER PACK",
      "capacity": 18,
-     "qty": 12,
+     "qty": 11,
      "status": "Normal",
      "price": 49,
      "img": "https://www.worldwidevending-vms.com/upload/commodity/383ad9ff24a547f08b4081e74c944277.png",
